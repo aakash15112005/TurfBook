@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TurfBook - Register</title>
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="../css/Style.css">
+</head>
+
+<body>
+
+    <div class="register-container">
+
+        <h1>Create Your Account</h1>
+        <p>Join TurfBook today!</p>
+
+         <!-- Add registration form here -->
+          <form id="registerform">
+            <!-- Select Account Type -->
+             <div class="user-type">
+                <button type="button" id="registerPlayerBtn">Player</button>
+                <button type="button" id="registerOwnerBtn">Facility Owner</button>
+             </div>
+
+            <label>Full Name</label>
+            <input type="text" id="fullname" placeholder="Enter your full name" required>
+
+            <label>Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email" 
+             required>
+
+            <label>Password</label>
+            <input type="password" id="registerPassword" placeholder="Enter your password" required>
+
+            <label>Confirm Password</label>
+            <input type="password" id="confirmPassword" placeholder="Confirm your password" required>
+
+            <button type="submit">Create Account</button>
+    </div>
+
+</body>
+</html>
