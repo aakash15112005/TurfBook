@@ -29,25 +29,20 @@ and book their preferred playing slots.
 - JavaScript
 - Visual Studio Code
 - Git and GitHub
-
 ## 📁 Project Structure
 
+```text
 TurfBook/
 │
 ├── Frontend/
 │   ├── CSS/
-│   │   └── Style.css
 │   ├── images/
 │   ├── javascript/
-│   │   └── login.js
 │   └── pages/
-│       ├── Index.html
-│       ├── login.html
-│       └── register.html
 │
 ├── images/
 └── README.md
-
+```
 ## 👨‍💻 Developer
 
 Developed by **Aakash Shingadia**
